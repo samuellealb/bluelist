@@ -1,6 +1,7 @@
 ---
+name: new-server-endpoint
 description: 'Scaffold a new Nuxt/Nitro server API endpoint for Bluelist with defineEventHandler, body validation, runtimeConfig secrets, and createError handling.'
-agent: 'agent'
+disable-model-invocation: true
 argument-hint: 'Endpoint path, method, and purpose'
 ---
 

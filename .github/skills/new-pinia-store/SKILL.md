@@ -1,6 +1,7 @@
 ---
+name: new-pinia-store
 description: 'Scaffold a new Pinia options-API store for Bluelist with the standard state/actions/getters and pagination slice pattern.'
-agent: 'agent'
+disable-model-invocation: true
 argument-hint: 'Store name and what it manages'
 ---
 

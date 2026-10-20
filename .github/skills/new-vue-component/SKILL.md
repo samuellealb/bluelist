@@ -1,6 +1,7 @@
 ---
+name: new-vue-component
 description: 'Scaffold a new Vue component for Bluelist following project conventions (script setup, typed props, BEM, per-component CSS).'
-agent: 'agent'
+disable-model-invocation: true
 argument-hint: 'Component name and purpose'
 ---
 

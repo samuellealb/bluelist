@@ -1,7 +1,7 @@
 ---
+name: review-conventions
 description: "Review the current uncommitted changes (or a specified diff) against Bluelist's architecture and conventions before committing."
-agent: 'agent'
-tools: [search, read, execute]
+disable-model-invocation: true
 argument-hint: 'Optional: files or area to focus on'
 ---
 

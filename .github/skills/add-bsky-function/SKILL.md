@@ -1,6 +1,7 @@
 ---
+name: add-bsky-function
 description: "Add a new function to src/lib/bskyService.ts following Bluelist's auth-guard, agent, DataObject return, and store-sync conventions."
-agent: 'agent'
+disable-model-invocation: true
 argument-hint: 'Describe the Bluesky operation to add'
 ---
 
